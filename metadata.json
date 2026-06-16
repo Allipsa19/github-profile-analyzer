@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Profile Analyzer",
+  "description": "An interactive full-stack dashboard that analyzes public GitHub profiles with language distribution charts, SQL history storage, and Gemini AI-generated developer personas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
